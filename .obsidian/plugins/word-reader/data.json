@@ -38,24 +38,6 @@
       }
     },
     {
-      "path": "docs/pdr-2027-165.docx",
-      "mtime": 1792935465423,
-      "format": "docx",
-      "lastAccessed": 1859,
-      "position": {
-        "scrollLeft": 0,
-        "scrollTop": 1400
-      },
-      "zoom": {
-        "scale": 1,
-        "fit": false
-      },
-      "navigation": {
-        "panelVisible": true,
-        "collapsedIds": []
-      }
-    },
-    {
       "path": "refrence/PDR-playable/pdr-2027-098.docx",
       "mtime": 1792928779109,
       "format": "docx",
@@ -93,15 +75,15 @@
     },
     {
       "path": "docs/pdr-2027-165.docx",
-      "mtime": 1792935693853,
+      "mtime": 1792941891371,
       "format": "docx",
-      "lastAccessed": 2431,
+      "lastAccessed": 2268,
       "position": {
         "scrollLeft": 0,
         "scrollTop": 0
       },
       "zoom": {
-        "scale": 1.2000000000000002,
+        "scale": 1,
         "fit": false
       },
       "navigation": {
