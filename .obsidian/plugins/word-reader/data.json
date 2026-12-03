@@ -20,52 +20,16 @@
   },
   "readingStates": [
     {
-      "path": "refrence/PDR-playable/pdr-2027-098(1).docx",
-      "mtime": 1792928620672,
+      "path": "docs/~$r-2027-165.docx",
+      "mtime": 1796295306852,
       "format": "docx",
-      "lastAccessed": 1183,
+      "lastAccessed": 530,
       "position": {
         "scrollLeft": 0,
         "scrollTop": 0
       },
       "zoom": {
         "scale": 1,
-        "fit": false
-      },
-      "navigation": {
-        "panelVisible": true,
-        "collapsedIds": []
-      }
-    },
-    {
-      "path": "refrence/PDR-playable/pdr-2027-098.docx",
-      "mtime": 1792928620670,
-      "format": "docx",
-      "lastAccessed": 1184,
-      "position": {
-        "scrollLeft": 0,
-        "scrollTop": 0
-      },
-      "zoom": {
-        "scale": 1,
-        "fit": false
-      },
-      "navigation": {
-        "panelVisible": true,
-        "collapsedIds": []
-      }
-    },
-    {
-      "path": "docs/pdr-2027-xxx.docx",
-      "mtime": 1792934966172,
-      "format": "docx",
-      "lastAccessed": 2138,
-      "position": {
-        "scrollLeft": 0,
-        "scrollTop": 0
-      },
-      "zoom": {
-        "scale": 1.35,
         "fit": false
       },
       "navigation": {
@@ -75,15 +39,15 @@
     },
     {
       "path": "docs/pdr-2027-165.docx",
-      "mtime": 1793037390318,
+      "mtime": 1792964107599,
       "format": "docx",
-      "lastAccessed": 2936,
+      "lastAccessed": 531,
       "position": {
         "scrollLeft": 0,
         "scrollTop": 0
       },
       "zoom": {
-        "scale": 1.2000000000000002,
+        "scale": 1.05,
         "fit": false
       },
       "navigation": {
