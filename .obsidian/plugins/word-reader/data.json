@@ -20,10 +20,10 @@
   },
   "readingStates": [
     {
-      "path": "docs/~$r-2027-165.docx",
-      "mtime": 1796295306852,
+      "path": "refrence/PDR-playable/pdr-2027-098(1).docx",
+      "mtime": 1792928620672,
       "format": "docx",
-      "lastAccessed": 530,
+      "lastAccessed": 1183,
       "position": {
         "scrollLeft": 0,
         "scrollTop": 0
@@ -38,16 +38,70 @@
       }
     },
     {
-      "path": "docs/pdr-2027-165.docx",
-      "mtime": 1792964107599,
+      "path": "refrence/PDR-playable/pdr-2027-098.docx",
+      "mtime": 1792928620670,
       "format": "docx",
-      "lastAccessed": 531,
+      "lastAccessed": 1184,
       "position": {
         "scrollLeft": 0,
         "scrollTop": 0
       },
       "zoom": {
-        "scale": 1.05,
+        "scale": 1,
+        "fit": false
+      },
+      "navigation": {
+        "panelVisible": true,
+        "collapsedIds": []
+      }
+    },
+    {
+      "path": "docs/pdr-2027-xxx.docx",
+      "mtime": 1792934966172,
+      "format": "docx",
+      "lastAccessed": 2138,
+      "position": {
+        "scrollLeft": 0,
+        "scrollTop": 0
+      },
+      "zoom": {
+        "scale": 1.35,
+        "fit": false
+      },
+      "navigation": {
+        "panelVisible": true,
+        "collapsedIds": []
+      }
+    },
+    {
+      "path": "docs/pdr-2027-165.docx",
+      "mtime": 1793477216816,
+      "format": "docx",
+      "lastAccessed": 2938,
+      "position": {
+        "scrollLeft": 0,
+        "scrollTop": 0
+      },
+      "zoom": {
+        "scale": 1.2000000000000002,
+        "fit": false
+      },
+      "navigation": {
+        "panelVisible": true,
+        "collapsedIds": []
+      }
+    },
+    {
+      "path": "docs/pre-2027-165.docx",
+      "mtime": 1796296918041,
+      "format": "docx",
+      "lastAccessed": 4053,
+      "position": {
+        "scrollLeft": 0,
+        "scrollTop": 0
+      },
+      "zoom": {
+        "scale": 1,
         "fit": false
       },
       "navigation": {
