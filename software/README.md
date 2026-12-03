@@ -8,6 +8,7 @@
 | **GitHub** | https://github.com/Dror-bszi/BeeSense (branch `main`) |
 | **עותק מקומי אצל דרור** | `\\wsl.localhost\Ubuntu\home\drorb\BeeSense` (בתוך WSL: `~/BeeSense`) |
 | **התיעוד (ה-vault הזה)** | https://github.com/Dror-bszi/BeeSense-Docs |
+| **חיבור ESP32-C3 ל-WSL** | [[esp32_c3_usb_wsl]] – usbipd, לוח חדש, תקלות |
 
 > שני repos נפרדים: **BeeSense** = קוד (firmware, כלים, דשבורד); **BeeSense-Docs** = ה-vault (PDR, ציוד, מקורות).
 
