@@ -1,9 +1,7 @@
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/plugins/obsidian-git/data.json
+.obsidian/plugins/word-reader/data.json
 .trash/
-
-/.obsidian/plugins/obsidian-git/data.json
-/.obsidian/plugins/word-reader/data.json
-/.obsidian/plugins/word-reader/data.json
-/.obsidian/plugins/word-reader/data.json
+.claudian/sessions/
+~$*
