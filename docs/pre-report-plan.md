@@ -1,7 +1,25 @@
 # דו"ח מכין – תכנית עבודה (pre-2027-165.docx)
 
 עודכן: 03.12.2026 · קובץ יעד: `docs/pre-2027-165.docx` (DOCX בלבד, לפי נוהל 10.4) · שפה: אנגלית כמו ה-PDR, תקצירים בעברית ובאנגלית
-משקל בציון הסופי: **12%**, המנחה האקדמי בודק · הגשה: עד **השבוע ה-6 של סמסטר א'** – ❓ לברר תאריך מדויק, ולתת למנחה לפחות שבועיים לבדיקה
+משקל בציון הסופי: **12%**, המנחה האקדמי בודק · הגשה: עד **השבוע ה-6 של סמסטר א'** – קבוצת PlayAble (אותו מנחה) הגישה ב-**06.12.2026**, כלומר הדדליין קרוב מאוד ❗ לאשר מול אתר הפרויקטים
+
+## רפרנס: דו"ח מכין של PlayAble (pre-2027-098, אותו מנחה, הוגש 06.12.2026)
+Drive: פלפלים → פרויקטי גמר → ידיד ורוסו – playable → דוח מכין – Preliminary Report → `pre-2027-098.docx` (גרסה סופית 02.12, אחרי הערות דן מ-01.12)
+https://drive.google.com/file/d/1mSr9BzNjHO_TVvgnZswvP4U5Wqj0g-To/view
+דוגמאות ישנות (s-2018…s-2022, Preliminary Report250–253): תיקיית `מכין_old` באותו Drive.
+
+**המבנה שלהם (נעתיק אותו):** שער → תוכן עניינים + רשימת איורים + רשימת טבלאות → תקציר עברית → תקציר אנגלית →
+1. Project Objectives – טבלה O1…O5: Objective | Property | Measure of success + פסקת **Expected contribution** + מה לא נבדק
+2. Spec Sheet – 2.1 Name & essence, 2.2 Technology, 2.3 Work stages, 2.4 Applications, 2.5 Performance spec (טבלה: Area | Spec | Target – Function, Inputs, Outputs, Latency, Reliability, Interfaces, Power, Environment, Physical form, Safety), 2.6 Block diagram
+3. Literature Review – תת-פרקים לפי נושא, **טבלאות השוואה** (Approach | Advantages | Disadvantages | Fit for project), טבלה "Prior work and what we must demonstrate"
+4. Proposed Solution – ארכיטקטורה + טבלת בלוקים (Block | Function | Implementation | Interfaces), תת-פרק לכל רכיב עם משוואות ממוספרות, מודל latency + גרף, **Feasibility and Progress since the PDR** (טבלת Done/Planned), Trade-offs, Constraints, Assumptions (טבלה: Assumption | Implication if wrong), Risks (טבלה: Risk | Likelihood | Impact | Mitigation)
+5. Project Scope – רשימת תוצרים, ממשקים, **Not included**
+6. Proposal for Final Testing – טבלה: # | Test | Method | Equipment/accuracy | Acceptance
+7. Budget – שכר: סטודנטים 2×400 ש' × 130 ₪, מנחה 30 ש' × 250 ₪, תקורה 25%; חלקים; שונות 10%; סה"כ
+8. Schedule – 8.1 Roles (פסקה לכל סטודנט + מילואים/גיבוי), 8.2 Milestones M0…M7 + גאנט
+References (IEEE) → Appendix A (קוד/מבנה), B טופס זכויות יוצרים לכל סטודנט, C טופס המלצת ציון לכל סטודנט
+
+**שים לב – טופס המלצת הציון העדכני (בדו"ח שלהם) כולל 8 קריטריונים**, שניים מעבר לנוהל: "איכות הפרויקט המוצע" (רמת המפרט הטכני) ו"המאפיינים העיקריים" – מימוש/ייצור מערכת, אנליזה מתמטית, תכנון אלגוריתמי, אינטגרציה עם מערכת קיימת, חקר ביצועים (2+ = ניקוד מלא). אצלנו: מימוש מערכת + אנליזה מתמטית (תקציב הספק, רגישות) + תכנון אלגוריתמי – להבליט.
 
 ## מה הבודק מחפש (טופס "המלצת ציון לדו"ח מכין")
 | % | קריטריון | איפה זה בדו"ח |
